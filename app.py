@@ -7,7 +7,19 @@ st.title("QUẢN LÝ ĐIỂM SINH VIÊN")
 
 # 1. Tạo dữ liệu
 data = {
-    'Họ tên': ['An', 'Bình', 'Chi', 'Dũng', 'Hà', 'Lan', 'Minh', 'Nam', 'Phúc', 'Trang'],
+    'Họ tên': [#1. Tạo frame
+import pandas as pd
+
+data = {
+    'Ho_ten': ['Phạm Bảo Trang', 'Mai Thùy Trang', 'Nguyễn Bảo Trâm', 'Võ Ngọc Bảo Trâm', 'Lâm Thị Thanh Tuyền', 'Nguyễn Minh Tiến', 'Trần Trọng Phúc Tri', 'Lê Phước Anh Tuấn', 'Nguyễn Thị Yến Ni', 'Nguyễn Kiều Oanh'],
+    'Chuyen_can': [8.0, 9.0, 7.0, 9.5, 8.5, 6.0, 9.0, 7.5, 8.0, 9.0],
+    'Giua_ky': [7.5, 8.0, 6.5, 9.0, 7.0, 5.5, 8.5, 7.0, 7.5, 8.5],
+    'Cuoi_ky': [8.0, 8.0, 6.5, 9.0, 7.5, 6.0, 8.5, 7.0, 8.0, 8.5]
+}
+
+df = pd.DataFrame(data)
+print("Bảng điểm ban đầu:")
+display(df)'],
     'Chuyên cần': [8.0, 9.0, 7.0, 9.5, 8.5, 6.0, 9.0, 7.5, 8.0, 9.0],
     'Giữa kỳ': [7.5, 8.0, 6.5, 9.0, 7.0, 5.5, 8.5, 7.0, 7.5, 8.5],
     'Cuối kỳ': [8.0, 8.0, 6.5, 9.0, 7.5, 6.0, 8.5, 7.0, 8.0, 8.5]
